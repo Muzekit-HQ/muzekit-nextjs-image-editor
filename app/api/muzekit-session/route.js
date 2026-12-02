@@ -11,9 +11,13 @@ export async function POST() {
       Authorization: `Bearer ${process.env.MUZEKIT_SECRET_KEY}`,
       "Content-Type": "application/json",
     },
-    body: JSON.stringify({ user: { id: String(user.id), name: user.name, email: user.email }, mode: "design" }),
+    // Name and email only when you have them: null and "" are refused (400).
+    body: JSON.stringify({
+      user: { id: String(user.id), ...(user.name && { name: user.name }), ...(user.email && { email: user.email }) },
+      mode: "design",
+    }),
   });
   const session = await response.json();
-  if (!response.ok) throw new Error(`Muzekit: ${session.error?.message} (${session.error?.code})`);
+  if (!response.ok) return Response.json({ error: session.error }, { status: response.status });
   return Response.json({ client_secret: session.client_secret });
 }

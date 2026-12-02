@@ -196,9 +196,7 @@ Or turn on **Render on save** under **Webhooks** and get the files each time a u
   <a href="https://render.com/deploy?repo=https://github.com/Muzekit-HQ/muzekit-nextjs-image-editor"><img src=".github/images/deploy-to-render.svg" alt="Deploy to Render" height="32"></a>
 </p>
 
-A deployed app needs a **Live key** (`mk_live_…`) and its domain under **Allowed domains** in the dashboard; Test keys only open the editor on localhost. Set `MUZEKIT_SECRET_KEY` in your host's environment variables, never in the code.
-
-![Allowed domains in the Muzekit dashboard](.github/images/allowed-domains.webp)
+A deployed app needs a **Live key** (`mk_live_…`) and its address (like `https://app.example.com`) under **Live domains** on the dashboard's **Custom Domains** page. Test keys open the editor on localhost and on the staging addresses you list under **Test domains**. Set `MUZEKIT_SECRET_KEY` in your host's environment variables, never in the code.
 
 On Vercel, add `MUZEKIT_SECRET_KEY` under Settings, Environment Variables: your Test key for Preview, your Live key for Production. Add your preview domain (like `your-app-git-main.vercel.app`) to Test's allowed domains and your production domain to Live's.
 
