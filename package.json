@@ -1,0 +1,21 @@
+{
+  "name": "muzekit-nextjs-image-editor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Next.js image editor starter (App Router): embed Muzekit's white-label image and video editor, with templates and export.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "next": "^16.5.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
