@@ -215,6 +215,7 @@ On Vercel, add `MUZEKIT_SECRET_KEY` under Settings, Environment Variables: your 
 - [React Image Editor](https://github.com/Muzekit-HQ/muzekit-react-image-editor)
 - [JavaScript Image Editor](https://github.com/Muzekit-HQ/muzekit-javascript-image-editor)
 - [Angular Image Editor](https://github.com/Muzekit-HQ/muzekit-angular-image-editor)
+- [React Video Editor](https://github.com/Muzekit-HQ/muzekit-react-video-editor)
 - [Every Muzekit starter](https://github.com/Muzekit-HQ/muzekit-starters): Vue, Laravel, Rails, Django, Go and more.
 - [Framework guides](https://muzekit.com/docs/examples) in the Muzekit docs.
 
